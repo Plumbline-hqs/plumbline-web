@@ -15,7 +15,7 @@ describe('DocsPage', () => {
   it('documents the real CLI surface, including the exit-code contract', () => {
     renderPage();
 
-    expect(screen.getByText(/npx @plumblinehq\/plumbline-checks run --home-domain/)).toBeInTheDocument();
+    expect(screen.getByText(/npx github:Plumbline-hqs\/plumbline-checks#v0.2.3 run --home-domain/)).toBeInTheDocument();
     expect(screen.getByText(/checks list --sep 10/)).toBeInTheDocument();
     expect(screen.getByText(/exit code is 0 unless an/i)).toBeInTheDocument();
   });

@@ -156,13 +156,14 @@ export function DocsPage() {
         />
         <div className="space-y-4 px-4 py-4 text-sm text-ink-soft">
           <p>
-            <code className="font-mono text-xs">@plumblinehq/plumbline-checks</code> is published to
-            npm. The CLI needs no configuration and touches nothing but the anchor you name:
+            <code className="font-mono text-xs">@plumblinehq/plumbline-checks</code> is not published to
+            npm; it is installed from a release tag. The CLI needs no configuration and touches
+            nothing but the anchor you name:
           </p>
-          <Code>{`npx @plumblinehq/plumbline-checks run --home-domain testanchor.stellar.org --seps 1,10
+          <Code>{`npx github:Plumbline-hqs/plumbline-checks#v0.2.3 run --home-domain testanchor.stellar.org --seps 1,10
 
 # or, installed:
-npm install -g @plumblinehq/plumbline-checks
+npm install github:Plumbline-hqs/plumbline-checks#v0.2.3
 plumbline run --home-domain example.com --seps 1 --network pubnet --json
 plumbline checks list --sep 10`}</Code>
           <ul className="list-disc space-y-1 pl-4">
@@ -333,7 +334,7 @@ console.log(all().length); // every registered check, browsable via checks list`
             <li>
               <a
                 className="underline decoration-line underline-offset-2 transition-colors hover:text-signal"
-                href="https://github.com/plumblinehq/plumbline-checks"
+                href="https://github.com/Plumbline-hqs/plumbline-checks"
               >
                 plumbline-checks
               </a>{' '}
@@ -343,7 +344,7 @@ console.log(all().length); // every registered check, browsable via checks list`
             <li>
               <a
                 className="underline decoration-line underline-offset-2 transition-colors hover:text-signal"
-                href="https://github.com/plumblinehq/plumbline-server"
+                href="https://github.com/Plumbline-hqs/plumbline-server"
               >
                 plumbline-server
               </a>{' '}
@@ -353,7 +354,7 @@ console.log(all().length); // every registered check, browsable via checks list`
             <li>
               <a
                 className="underline decoration-line underline-offset-2 transition-colors hover:text-signal"
-                href="https://github.com/plumblinehq/plumbline-web"
+                href="https://github.com/Plumbline-hqs/plumbline-web"
               >
                 plumbline-web
               </a>{' '}
@@ -367,7 +368,7 @@ console.log(all().length); // every registered check, browsable via checks list`
             SEP-6/24/31/38 in{' '}
             <a
               className="underline decoration-line underline-offset-2 transition-colors hover:text-signal"
-              href="https://github.com/plumblinehq/plumbline-checks/issues?q=is%3Aissue+is%3Aopen+label%3Acomplexity%3Atrivial"
+              href="https://github.com/Plumbline-hqs/plumbline-checks/issues?q=is%3Aissue+is%3Aopen+label%3Acomplexity%3Atrivial"
             >
               plumbline-checks
             </a>{' '}
