@@ -124,14 +124,14 @@ function Footer() {
             Source:{' '}
             <a
               className="underline decoration-line underline-offset-2 transition-colors hover:text-signal"
-              href="https://github.com/plumblinehq"
+              href="https://github.com/Plumbline-hqs"
             >
-              github.com/plumblinehq
+              github.com/Plumbline-hqs
             </a>{' '}
             · Apache-2.0 ·{' '}
             <a
               className="underline decoration-line underline-offset-2 transition-colors hover:text-signal"
-              href="https://github.com/plumblinehq/plumbline-server/blob/main/seeds/optout.yaml"
+              href="https://github.com/Plumbline-hqs/plumbline-server/blob/main/seeds/optout.yaml"
             >
               opt-out list
             </a>

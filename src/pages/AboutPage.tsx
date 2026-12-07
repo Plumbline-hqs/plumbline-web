@@ -201,7 +201,7 @@ overall   = mean of the scores of the SEPs that are applicable`}</code>
             opt-out list is committed in{' '}
             <a
               className="underline decoration-line underline-offset-2 transition-colors hover:text-signal"
-              href="https://github.com/plumblinehq/plumbline-server/blob/main/seeds/optout.yaml"
+              href="https://github.com/Plumbline-hqs/plumbline-server/blob/main/seeds/optout.yaml"
             >
               the server repository
             </a>{' '}

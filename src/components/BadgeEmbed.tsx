@@ -10,7 +10,7 @@ import { badgeUrl } from '../api/client';
 export function BadgeEmbed({ homeDomain }: { homeDomain: string }) {
   const [copied, setCopied] = useState(false);
   const url = badgeUrl(homeDomain);
-  const snippet = `[![Plumbline conformance score](${url})](https://github.com/plumblinehq)`;
+  const snippet = `[![Plumbline conformance score](${url})](https://github.com/Plumbline-hqs)`;
 
   async function copy() {
     try {

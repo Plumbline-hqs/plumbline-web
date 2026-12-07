@@ -27,12 +27,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/plumblinehq/plumbline-web.git"
+    "url": "git+https://github.com/Plumbline-hqs/plumbline-web.git"
   },
   "bugs": {
-    "url": "https://github.com/plumblinehq/plumbline-web/issues"
+    "url": "https://github.com/Plumbline-hqs/plumbline-web/issues"
   },
-  "homepage": "https://github.com/plumblinehq/plumbline-web#readme",
+  "homepage": "https://github.com/Plumbline-hqs/plumbline-web#readme",
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "^5.3.0",
     "@fontsource-variable/inter": "^5.3.0",

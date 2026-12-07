@@ -1,7 +1,7 @@
 # plumbline-web
 
 Public directory of Stellar anchor conformance. Renders what the
-[`plumbline-server`](https://github.com/plumblinehq/plumbline-server) API
+[`plumbline-server`](https://github.com/Plumbline-hqs/plumbline-server) API
 returns.
 
 **Live: <https://plumbline-web.onrender.com>** — reading the API at
@@ -56,7 +56,7 @@ These are guard conditions in the whole project, not preferences:
 
 This repository holds no check logic, no database and no scoring. If a check is
 wrong it is fixed in
-[`plumbline-checks`](https://github.com/plumblinehq/plumbline-checks) and pulled
+[`plumbline-checks`](https://github.com/Plumbline-hqs/plumbline-checks) and pulled
 in by the server; if a score is wrong it is fixed in `plumbline-server`.
 
 ## Development
