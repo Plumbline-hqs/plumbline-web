@@ -201,7 +201,7 @@ console.log(all().length); // every registered check, browsable via checks list`
             The HTTP client is injected, which is what makes the test suite network-free: tests stub{' '}
             <code className="font-mono text-xs">fetch</code> at this boundary. Requests are polite by
             construction — one in flight per host, at least two seconds between requests to the same
-            host, and a <code className="font-mono text-xs">User-Agent</code> carrying a contact URL.
+            host, and a <code className="font-mono text-xs">User-Agent</code> carrying a contact URL and address.
           </p>
         </div>
       </Panel>

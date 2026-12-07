@@ -174,7 +174,7 @@ overall   = mean of the scores of the SEPs that are applicable`}</code>
           <p>
             Requests are polite by construction: one in flight per host, at least two seconds
             between requests to the same host, and a{' '}
-            <code className="font-mono text-xs">User-Agent</code> carrying a contact URL.
+            <code className="font-mono text-xs">User-Agent</code> carrying a contact URL and address.
           </p>
         </div>
       </Panel>
