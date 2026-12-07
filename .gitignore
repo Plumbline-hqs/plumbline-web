@@ -144,3 +144,6 @@ vite.config.ts.timestamp-*
 
 # Claude Code local tooling config
 .claude/
+
+# Local scratch space: browser profiles and captured HTML from manual QA.
+.scratch/
