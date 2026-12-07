@@ -49,7 +49,7 @@ These are guard conditions in the whole project, not preferences:
 4. **No funded accounts.** The SEP-10 check generates an ephemeral keypair only
    to supply an `account` query parameter.
 5. **Politeness by default.** One request in flight per host, at least two
-   seconds between requests to the same host, and a documented opt-out. Any
+   seconds between requests to the same host, and a [documented opt-out](https://github.com/Plumbline-hqs/plumbline-server/blob/main/OPT_OUT.md). Any
    anchor that asks to be removed is removed.
 6. **No secrets in evidence.** Stored response bodies are truncated to 2 KB and
    redacted by the checks package before persistence.

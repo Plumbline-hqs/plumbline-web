@@ -198,10 +198,10 @@ overall   = mean of the scores of the SEPs that are applicable`}</code>
         <div className="space-y-3 px-4 py-4 text-sm text-ink-soft">
           <p>
             Any anchor that asks to be removed is removed, same day and without argument. The
-            opt-out list is committed in{' '}
+            opt-out process is documented in{' '}
             <a
               className="underline decoration-line underline-offset-2 transition-colors hover:text-signal"
-              href="https://github.com/Plumbline-hqs/plumbline-server/blob/main/seeds/optout.yaml"
+              href="https://github.com/Plumbline-hqs/plumbline-server/blob/main/OPT_OUT.md"
             >
               the server repository
             </a>{' '}
